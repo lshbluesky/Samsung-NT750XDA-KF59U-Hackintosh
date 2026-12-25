@@ -1,8 +1,6 @@
 # ✨ Samsung Galaxy Book NT750XDA-KF59U Hackintosh 🌌
 
-![iGPU Info](https://github.com/lshbluesky/Samsung-NT750XDA-KF59U-Hackintosh/assets/61459016/d66c1321-5d2b-4ac1-a0a6-89bef2fcfed6)
-
-![Sonoma](https://github.com/lshbluesky/Samsung-NT750XDA-KF59U-Hackintosh/assets/61459016/d2c46935-07e5-4de5-9edc-f0e4c16235f3)
+<img width="1920" height="1080" alt="Sequoia" src="https://github.com/user-attachments/assets/04f09d71-fb32-479e-920d-c03792b27fdb" />
 
 ## 🌿 System Specification
 | Name | Description |
@@ -16,12 +14,9 @@
 | TouchPad | Samsung I2C Precision TouchPad (SPTP, IOName : ATML3000/ELAN0B00) |
 | BIOS | AMI Aptio Setup Utility (Version P21CFD) |
 
-## 🍃 Installed macOS & OpenCore Versions
-- macOS Catalina 10.15.7
-- macOS Big Sur 11.x
-- macOS Monterey 12.x
-- macOS Ventura 13.x
-- macOS Sonoma 14.x
+## 🍃 Supported macOS & OpenCore Versions
+- macOS Sequoia 15.8.x
+- macOS Tahoe 26.7 or newer
 - OpenCore r1.0.8
 
 ## 🍁 BIOS Settings
@@ -36,10 +31,6 @@
     - CD Clock Frequency `(Variable : 0x47)` : 648 MHz `(Value : 0x7)` / 652.8 MHz `(Value : 0x8)`
       - Even though I used RU.efi to force CD Clock Frequency to 648 MHz or higher in BIOS settings, `-igfxcdc` boot arg is still required.
 
-## ⚠️ Attention
-- Intel Iris Xe Graphics iGPU is not supported by macOS and QE/CI acceleration is not available. [Discussion #15](https://github.com/lshbluesky/Samsung-NT750XDA-KF59U-Hackintosh/discussions/15)
-  - Therefore, it is difficult to actually use macOS on Intel 11th Gen Tiger Lake systems.
-
 ## 📋 Install Guide
 - The installation guide is almost the same as the Ice Lake Laptop in the OpenCore Install Guide. [Link](https://dortania.github.io/OpenCore-Install-Guide/config-laptop.plist/icelake.html)
   - However, the following additional settings are required.
@@ -52,31 +43,30 @@
     - If `AppleXcpmExtraMsrs` in Kernel - Quirks is not set to `True`, the booting stops at the `[EB|#LOG:EXITBS:START]` log.
 
 But, the above settings are already applied to the EFI folder.
-So, you only need to modify the settings for the graphics-related parts below.
 
-While installing macOS, delete all items(including IGPU) in Config.plist - Device Properties and boot by adding the `-igfxvesa` boot arg.
-Try various ways to enable QE/CI acceleration of Iris Xe graphics **after macOS installation is complete.**
+> [!IMPORTANT]
+> After completing the macOS installation, please refer to the `Installation` section in the [WhateverXe](https://github.com/b00t0x/WhateverXe).
 
 > [!NOTE]
 > If you still cannot boot or install macOS, it seems that you need to check the log and modify the settings to suit your Tiger Lake laptop.
 > I hope you will solve this yourself.
 
 ## ✅ Working
+- [X] Intel Iris Xe Graphics QE/CI
 - [X] Realtek ALC 256 Internal Speaker
+- [X] Realtek ALC 256 Internal Microphone
 - [X] Realtek ALC 256 ComboJack Headphone
 - [X] Realtek ALC 256 ComboJack Microphone
-- [X] Speed Step (XCPM, Partially working)
+- [X] Speed Step & Power Management (XCPM)
 - [X] Intel Wi-Fi 6 AX201 160MHz
 - [X] Intel AX201 Bluetooth
 - [X] USB 3.x & USB Port Map
 - [X] Integrated Webcam
 - [X] Battery Percentage Indication
-- [X] Samsung I2C Precision TouchPad (Polling Mode Only)
+- [X] Samsung I2C Precision TouchPad (GPIO Interrupt)
+- [X] Brightness Control
+- [X] Fn Keys (Brightness & Sound Volume Control)
+- [X] AirDrop
 
-## ❌ Not Working
-- [ ] Intel Iris Xe Graphics G7 QE/CI
-- [ ] Realtek ALC 256 Internal Microphone
-- [ ] Complete/Full Power Management
-- [ ] Brightness Control
-- [ ] Fn Keys (Brightness & Sound Volume Control)
+## ⚠️ Not Tested
 - [ ] Sleep & Wake
