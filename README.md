@@ -7,12 +7,12 @@
 | - | - |
 | CPU | Intel 11th Gen Tiger Lake Core i5-1135G7 4.20 GHz |
 | Chipsets | Intel Tiger Lake-LP |
-| Graphics | Intel Iris Xe Graphics G7 |
+| Graphics | Intel Iris Xe Graphics |
 | Memory | LPDDR4x 4267 MHz 8GB |
 | Sound | Realtek HD Audio ALC 256 |
 | Wi-Fi / Bluetooth | Intel Wi-Fi 6 AX201 160MHz |
 | TouchPad | Samsung I2C Precision TouchPad (SPTP, IOName : ATML3000/ELAN0B00) |
-| BIOS | AMI Aptio Setup Utility (Version P21CFD) |
+| BIOS | AMI Aptio Setup Utility (Version P22CFD) |
 
 ## 🍃 Supported macOS & OpenCore Versions
 - macOS Sequoia 15.8.x
