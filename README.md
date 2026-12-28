@@ -8,8 +8,8 @@
 | CPU | Intel 11th Gen Tiger Lake Core i5-1135G7 4.20 GHz |
 | Chipsets | Intel Tiger Lake-LP |
 | Graphics | Intel Iris Xe Graphics |
-| Memory | LPDDR4x 4267 MHz 8GB |
-| Sound | Realtek HD Audio ALC 256 |
+| Memory | LPDDR4x 4267MHz 8GB |
+| Sound | Realtek HD Audio ALC256 |
 | Wi-Fi / Bluetooth | Intel Wi-Fi 6 AX201 160MHz |
 | TouchPad | Samsung I2C Precision TouchPad (SPTP, IOName : ATML3000/ELAN0B00) |
 | BIOS | AMI Aptio Setup Utility (Version P22CFD) |
@@ -28,8 +28,6 @@
     - CFG Lock `(Variable : 0x43)` : Disabled `(Value : 0x0)`
   - SaSetup `(VarStore : 0x5)`
     - DVMT Pre-Allocated Memory `(Variable : 0x84)` : 64MB `(Value : 0x2)`
-    - CD Clock Frequency `(Variable : 0x47)` : 648 MHz `(Value : 0x7)` / 652.8 MHz `(Value : 0x8)`
-      - Even though I used RU.efi to force CD Clock Frequency to 648 MHz or higher in BIOS settings, `-igfxcdc` boot arg is still required.
 
 ## 📋 Install Guide
 - The installation guide is almost the same as the Ice Lake Laptop in the OpenCore Install Guide. [Link](https://dortania.github.io/OpenCore-Install-Guide/config-laptop.plist/icelake.html)
@@ -53,10 +51,10 @@ But, the above settings are already applied to the EFI folder.
 
 ## ✅ Working
 - [X] Intel Iris Xe Graphics QE/CI
-- [X] Realtek ALC 256 Internal Speaker
-- [X] Realtek ALC 256 Internal Microphone
-- [X] Realtek ALC 256 ComboJack Headphone
-- [X] Realtek ALC 256 ComboJack Microphone
+- [X] Realtek ALC256 Internal Speaker
+- [X] Realtek ALC256 Internal Microphone
+- [X] Realtek ALC256 ComboJack Headphone
+- [X] Realtek ALC256 ComboJack Microphone
 - [X] Speed Step & Power Management (XCPM)
 - [X] Intel Wi-Fi 6 AX201 160MHz
 - [X] Intel AX201 Bluetooth
