@@ -51,8 +51,9 @@ But, the above settings are already applied to the EFI folder.
 
 ## ✅ Working
 - [X] Intel Iris Xe Graphics QE/CI
+- [X] Intel Iris Xe Graphics External HDMI Display Output
+- [X] Intel Smart Sound Technology Digital Microphone
 - [X] Realtek ALC256 Internal Speaker
-- [X] Realtek ALC256 Internal Microphone
 - [X] Realtek ALC256 ComboJack Headphone
 - [X] Realtek ALC256 ComboJack Microphone
 - [X] Speed Step & Power Management (XCPM)
